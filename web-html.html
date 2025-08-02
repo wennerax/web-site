@@ -1,0 +1,75 @@
+<!-- В верхней части добавим кнопку входа/регистрации -->
+<header>
+  <img src="https://i.postimg.cc/xdfgzspR/phantom.jpg" alt="Логотип" class="logo"/>
+  <nav>
+    <button class="nav-btn" data-section="shop">Магазин</button>
+    <button class="nav-btn" data-section="support">Поддержка</button>
+    <button class="nav-btn" data-section="forum">Форум</button>
+    <button class="nav-btn" data-section="reviews">Отзывы</button>
+    <button id="authBtn">Войти / Регистрация</button>
+  </nav>
+</header>
+
+<!-- Модальное окно авторизации/регистрации -->
+<div id="authModal" class="modal hidden">
+  <div class="modal-content">
+    <h3>Вход / Регистрация</h3>
+    <button id="registerBtn">Зарегистрироваться</button>
+    <button id="loginBtn">Войти</button>
+    <button class="close-btn" data-close="authModal">Закрыть</button>
+  </div>
+</div>
+
+<!-- Модальное окно регистрации -->
+<div id="registerForm" class="modal hidden">
+  <div class="modal-content">
+    <h3>Регистрация</h3>
+    <form id="regForm">
+      <input type="text" id="regNickname" placeholder="Никнейм" required/><br/>
+      <input type="email" id="regEmail" placeholder="Email" required/><br/>
+      <button type="submit">Зарегистрироваться</button>
+    </form>
+    <button class="close-btn" data-close="registerForm">Закрыть</button>
+  </div>
+</div>
+
+<!-- Модальное окно входа -->
+<div id="loginForm" class="modal hidden">
+  <div class="modal-content">
+    <h3>Вход</h3>
+    <form id="loginFormInner">
+      <input type="text" id="loginNickname" placeholder="Никнейм" required/><br/>
+      <button type="submit">Войти</button>
+    </form>
+    <button class="close-btn" data-close="loginForm">Закрыть</button>
+  </div>
+</div>
+
+<!-- Модальное окно покупки товара -->
+<div id="purchaseModal" class="modal hidden">
+  <div class="modal-content">
+    <h3>Покупка: <span id="productName"></span></h3>
+    <p>Введите никнейм и email для получения чека</p>
+    <form id="purchaseForm">
+      <input type="text" id="playerNickname" placeholder="Ваш никнейм" required/><br/>
+      <input type="email" id="playerEmail" placeholder="Email" required/><br/>
+      <button type="submit">Продолжить</button>
+    </form>
+    <button class="close-btn" data-close="purchaseModal">Отмена</button>
+  </div>
+</div>
+
+<!-- Способы оплаты -->
+<div id="paymentMethods" class="modal hidden">
+  <div class="modal-content">
+    <h3>Выберите способ оплаты</h3>
+    <div class="payment-logos">
+      <img src="https://img.icons8.com/color/48/000000/credit-card.png" alt="Карта" title="Карта" data-method="card"/>
+      <img src="https://img.icons8.com/ios/50/000000/apple-pay-logo.png" alt="Apple Pay" title="Apple Pay" data-method="applepay"/>
+      <img src="https://img.icons8.com/color/48/000000/mir-card.png" alt="Mir Pay" title="Mir Pay" data-method="mir"/>
+      <img src="https://img.icons8.com/ios/50/000000/sbp.png" alt="SBP" title="SBP" data-method="sbp"/>
+      <img src="https://img.icons8.com/ios/50/000000/qr-code.png" alt="QR" title="QR-код" data-method="qr"/>
+    </div>
+    <button class="close-btn" data-close="paymentMethods">Отмена</button>
+  </div>
+</div>
